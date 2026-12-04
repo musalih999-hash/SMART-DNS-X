@@ -1,0 +1,14 @@
+بناء APK من الهاتف باستخدام Termux وGitHub Actions:
+1) فك ضغط المشروع في الهاتف.
+2) من Termux ادخل إلى مجلد المشروع.
+3) نفذ: pkg update && pkg install git
+4) نفذ: git init -b main
+5) نفذ: git add .
+6) نفذ: git commit -m "Initial SMART DNS X Android project"
+7) أنشئ مستودعاً جديداً فارغاً على GitHub ثم نفذ:
+   git remote add origin https://github.com/USERNAME/REPOSITORY.git
+   git push -u origin main
+8) افتح المستودع في GitHub > Actions > Build SMART DNS X APK > Run workflow.
+9) بعد نجاح البناء، افتح تشغيل Workflow ثم نزّل Artifact باسم SMART-DNS-X-debug-APK.
+10) فك ضغط ملف Artifact وثبّت app-debug.apk على الهاتف.
+ملاحظة: البناء يتم على خوادم GitHub لأن Android SDK الرسمي وأدواته لا تعمل محلياً بسهولة على معمارية Android ARM داخل Termux.
