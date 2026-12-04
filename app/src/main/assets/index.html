@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>SMART DNS X — تصميم نيون للألعاب والحماية</title>
   <style>
     * {
@@ -567,6 +567,32 @@
     }
 
   </style>
+
+<style id="smart-dns-responsive-neon-frame">
+html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: max(5px, env(safe-area-inset-top))
+         max(5px, env(safe-area-inset-right))
+         max(5px, env(safe-area-inset-bottom))
+         max(5px, env(safe-area-inset-left));
+  border: 2px solid rgba(173, 91, 255, .9);
+  border-radius: clamp(22px, 4vw, 42px);
+  box-shadow: 0 0 6px #ad5bff, 0 0 14px rgba(132,55,255,.6);
+  pointer-events: none;
+  z-index: 2147483647;
+}
+</style>
+
 </head>
 <body>
   <div class="device-shell">
