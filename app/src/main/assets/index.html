@@ -530,7 +530,155 @@
       border-radius: 18px;
     }
 
-  </style>
+
+/* SMART_DNS_X_AUTO_RESPONSIVE_V1 */
+html {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: max(4px, env(safe-area-inset-top))
+           max(4px, env(safe-area-inset-right))
+           max(4px, env(safe-area-inset-bottom))
+           max(4px, env(safe-area-inset-left));
+  align-items: center;
+  justify-content: center;
+}
+
+.device-shell {
+  width: min(100%, 390px);
+  height: min(94vh, 900px);
+  height: min(94dvh, 900px);
+  min-height: 0;
+  max-height: calc(100dvh - 8px);
+  flex: 0 1 auto;
+  padding: clamp(6px, 2.5vw, 10px)
+           clamp(7px, 3vw, 14px)
+           clamp(5px, 2vw, 8px);
+  border-radius: clamp(20px, 5vw, 36px);
+}
+
+.ui-layer {
+  min-height: 0;
+  flex: 1;
+}
+
+.screen {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.bottom-bar {
+  flex: 0 0 auto;
+  width: 100%;
+  padding-bottom: max(3px, env(safe-area-inset-bottom));
+}
+
+.brand-box .dragon-logo,
+.brand-box .dragon-image-small {
+  width: clamp(92px, 22dvh, 160px) !important;
+  height: clamp(76px, 17dvh, 125px) !important;
+  object-fit: contain;
+}
+
+.power-glow-ring {
+  width: clamp(118px, 25dvh, 174px);
+  height: clamp(118px, 25dvh, 174px);
+  flex-shrink: 0;
+}
+
+.power-circle {
+  width: clamp(100px, 21dvh, 145px);
+  height: clamp(100px, 21dvh, 145px);
+  flex-shrink: 0;
+}
+
+.tile-card {
+  min-width: 0;
+}
+
+img, svg {
+  max-width: 100%;
+}
+
+@media (max-height: 700px) {
+  .device-shell {
+    height: 96dvh;
+    max-height: 96dvh;
+  }
+
+  .screen {
+    gap: 5px;
+  }
+
+  .brand-name {
+    font-size: clamp(19px, 4.5vw, 27px);
+  }
+
+  .power-zone {
+    margin: 0;
+  }
+
+  .bottom-bar {
+    margin-top: 3px;
+    padding-top: 4px;
+  }
+}
+
+@media (max-width: 360px) {
+  .device-shell {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .bottom-bar {
+    gap: 1px;
+  }
+
+  .bar-btn {
+    font-size: 9px;
+    padding-left: 1px;
+    padding-right: 1px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  body {
+    align-items: center;
+  }
+
+  .device-shell {
+    width: min(96vw, 760px);
+    height: 96dvh;
+    max-height: 96dvh;
+  }
+
+  .brand-box .dragon-logo,
+  .brand-box .dragon-image-small {
+    width: 76px !important;
+    height: 60px !important;
+  }
+
+  .power-glow-ring {
+    width: 100px;
+    height: 100px;
+  }
+
+  .power-circle {
+    width: 84px;
+    height: 84px;
+  }
+}
+/* END SMART_DNS_X_AUTO_RESPONSIVE_V1 */
+
+</style>
 
 </head>
 <body>
