@@ -55,42 +55,6 @@
       height: 100%;
     }
 
-    .status-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12px;
-      font-weight: 700;
-      color: #ffffff;
-      padding: 2px 6px 8px;
-    }
-    .status-right {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .bat-shell {
-      width: 21px;
-      height: 10.5px;
-      border: 1.5px solid #ffffff;
-      border-radius: 3px;
-      padding: 1.2px;
-      display: inline-flex;
-      align-items: center;
-    }
-    .bat-level {
-      width: 100%;
-      height: 100%;
-      background: #ffffff;
-      border-radius: 1px;
-    }
-    .bat-cap {
-      width: 1.8px;
-      height: 4px;
-      background: #ffffff;
-      border-radius: 0 1px 1px 0;
-      margin-right: 1px;
-    }
 
     .screen {
       display: none;
@@ -568,31 +532,6 @@
 
   </style>
 
-<style id="smart-dns-responsive-neon-frame">
-html, body {
-  width: 100%;
-  min-height: 100%;
-  overflow-x: hidden;
-}
-body {
-  min-height: 100vh;
-  min-height: 100dvh;
-}
-body::after {
-  content: "";
-  position: fixed;
-  inset: max(5px, env(safe-area-inset-top))
-         max(5px, env(safe-area-inset-right))
-         max(5px, env(safe-area-inset-bottom))
-         max(5px, env(safe-area-inset-left));
-  border: 2px solid rgba(173, 91, 255, .9);
-  border-radius: clamp(22px, 4vw, 42px);
-  box-shadow: 0 0 6px #ad5bff, 0 0 14px rgba(132,55,255,.6);
-  pointer-events: none;
-  z-index: 2147483647;
-}
-</style>
-
 </head>
 <body>
   <div class="device-shell">
@@ -642,24 +581,6 @@ body::after {
       </div>
     </div>
     <div class="ui-layer">
-      <div class="status-bar">
-        <span>9:41</span>
-        <div class="status-right">
-          <svg width="14" height="11" viewBox="0 0 16 12" fill="#fff">
-            <rect x="0.5" y="8" width="2.5" height="4" rx="0.6"/>
-            <rect x="4.8" y="5.8" width="2.5" height="6.2" rx="0.6"/>
-            <rect x="9.1" y="3.2" width="2.5" height="8.8" rx="0.6"/>
-            <rect x="13.4" y="0.5" width="2.5" height="11.5" rx="0.6"/>
-          </svg>
-          <svg width="14" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
-            <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
-            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
-            <circle cx="12" cy="20" r="1.2" fill="#fff"/>
-          </svg>
-          <div style="display:flex;align-items:center;">
-            <div class="bat-shell"><div class="bat-level"></div></div>
-            <div class="bat-cap"></div>
-          </div>
         </div>
       </div>
 
