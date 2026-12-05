@@ -678,6 +678,120 @@ img, svg {
 }
 /* END SMART_DNS_X_AUTO_RESPONSIVE_V1 */
 
+
+
+/* SMART_DNS_X_FULLSCREEN_V1 */
+html {
+  width: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  min-width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  overflow: hidden;
+  background: #020308;
+}
+
+.device-shell {
+  position: relative;
+  width: 100% !important;
+  max-width: none !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  flex: 1 1 100%;
+  margin: 0 !important;
+  padding:
+    max(8px, env(safe-area-inset-top))
+    max(10px, env(safe-area-inset-right))
+    max(6px, env(safe-area-inset-bottom))
+    max(10px, env(safe-area-inset-left)) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+.ui-layer {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+.screen {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.screen::-webkit-scrollbar {
+  display: none;
+}
+
+.bottom-bar {
+  width: 100%;
+  flex: 0 0 auto;
+  margin-bottom: 0;
+}
+
+.tile-card {
+  min-width: 0;
+}
+
+img, svg {
+  max-width: 100%;
+}
+
+@media (max-height: 700px) {
+  .screen {
+    gap: 5px;
+  }
+
+  .brand-box .dragon-logo,
+  .brand-box .dragon-image-small {
+    height: clamp(65px, 15dvh, 110px) !important;
+    width: clamp(85px, 20dvh, 145px) !important;
+  }
+
+  .power-glow-ring {
+    width: clamp(105px, 22dvh, 145px);
+    height: clamp(105px, 22dvh, 145px);
+  }
+
+  .power-circle {
+    width: 88%;
+    height: 88%;
+  }
+}
+
+@media (max-width: 360px) {
+  .device-shell {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+  }
+
+  .bottom-bar {
+    gap: 1px;
+  }
+}
+/* END SMART_DNS_X_FULLSCREEN_V1 */
+
 </style>
 
 </head>
