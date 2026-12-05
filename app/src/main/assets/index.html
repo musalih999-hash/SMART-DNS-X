@@ -794,6 +794,18 @@ img, svg {
 
 </style>
 
+
+<style id="SMART_DNS_X_DISABLE_TEXT_SELECTION">
+* {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none !important;
+}
+html, body {
+  -webkit-tap-highlight-color: transparent;
+}
+</style>
+
 </head>
 <body>
   <div class="device-shell">
@@ -1458,5 +1470,14 @@ img, svg {
     translateElement(document.body);
 
   </script>
+
+<script id="SMART_DNS_X_DISABLE_TEXT_SELECTION_SCRIPT">
+document.addEventListener('selectstart', e => e.preventDefault(), true);
+document.addEventListener('contextmenu', e => e.preventDefault(), true);
+document.addEventListener('copy', e => e.preventDefault(), true);
+document.addEventListener('cut', e => e.preventDefault(), true);
+document.addEventListener('dragstart', e => e.preventDefault(), true);
+</script>
+
 </body>
 </html>
